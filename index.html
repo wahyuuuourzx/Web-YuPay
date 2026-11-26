@@ -17,25 +17,30 @@
       <a class="brand" href="#hero"><img class="logo-img" src="assets/logo-yupay.png" alt="YuPay logo">YuPay</a>
       <div class="nav-links" id="navLinks">
         <a href="#hero">Home</a><a href="#fitur">Fitur</a><a href="#harga">Harga</a><a href="#faq">FAQ</a><a
-          href="download.html">Download</a><a href="kontak.html">Kontak</a>
+          href="download.html">Download</a><a href="kontak.html">Kontak</a><a href="https://app.yupay.my.id" target="_blank" rel="noopener noreferrer">Masuk Aplikasi</a>
       </div>
+      <a class="nav-btn outline" href="https://app.yupay.my.id" target="_blank" rel="noopener noreferrer">Akses POS</a>
       <a class="nav-btn" href="#harga">Mulai Gratis</a>
-      <button class="menu" id="menu" aria-label="Menu">☰</button>
+      <button class="menu" id="menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="hero">
+      <div class="dotgrid"></div>
       <div class="glow g1"></div>
       <div class="glow g2"></div>
       <div class="container hero-grid">
         <div class="hero-copy reveal">
-          <div class="eyebrow">● Kasir digital untuk bisnis modern</div>
+          <div class="eyebrow"><span class="pulse-dot"></span> Kasir digital untuk bisnis modern</div>
           <h1>Kelola bisnis.<br><span>Lebih sederhana.</span></h1>
           <p>YuPay membantu bisnis mengelola transaksi, produk, stok, dan laporan dalam satu aplikasi kasir yang simpel,
             cepat, dan modern.</p>
           <div class="actions">
             <a class="btn primary" href="#harga">Mulai 7 Hari Gratis →</a>
+            <a class="btn secondary" href="https://app.yupay.my.id" target="_blank" rel="noopener noreferrer">Akses POS →</a>
             <a class="btn secondary" href="#fitur">Lihat Fitur</a>
           </div>
           <div class="note">✓ Trial 7 hari tanpa biaya &nbsp;&nbsp; ✓ Tanpa kartu kredit</div>
@@ -47,8 +52,30 @@
             <div class="mock">
               <aside>
                 <strong><img class="mock-logo-img" src="assets/logo-yupay.png" alt="YuPay logo"> YuPay</strong>
-                <a class="active">⌂ Dashboard</a><a>▣ Kasir</a><a>◇ Produk</a><a>▤ Stok</a><a>◫ Transaksi</a><a>◌
-                  Laporan</a>
+                <a class="active">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+                  Dashboard
+                </a>
+                <a>
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M3 11h18"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                  Kasir
+                </a>
+                <a>
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5Z"/><path d="M3 8v8l9 5 9-5V8"/></svg>
+                  Produk
+                </a>
+                <a>
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9"/></svg>
+                  Stok
+                </a>
+                <a>
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v19l-3-2-3 2-3-2-3 2V2Z"/><path d="M9 7h6M9 11h6"/></svg>
+                  Transaksi
+                </a>
+                <a>
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l3-4 3 3 5-7"/></svg>
+                  Laporan
+                </a>
               </aside>
               <div class="mock-main">
                 <div class="mock-head">
@@ -60,15 +87,21 @@
                 </div>
                 <div class="chart">
                   <div><b>Penjualan</b><small>7 hari terakhir</small></div>
-                  <section><i style="height:42%"></i><i style="height:62%"></i><i style="height:51%"></i><i
-                      style="height:76%"></i><i style="height:58%"></i><i style="height:88%"></i><i
-                      style="height:72%"></i></section>
+                  <section>
+                    <i style="height:42%" title="Senin"></i><i style="height:62%" title="Selasa"></i><i style="height:51%" title="Rabu"></i><i style="height:76%" title="Kamis"></i><i style="height:58%" title="Jumat"></i><i style="height:88%" title="Sabtu"></i><i style="height:72%" title="Minggu"></i>
+                  </section>
                 </div>
               </div>
             </div>
           </div>
-          <div class="float-card f1">✓ <span><b>Pembayaran</b><small>Berhasil</small></span></div>
-          <div class="float-card f2">Rp <span><b>Rp 1.280.000</b><small>Penjualan hari ini</small></span></div>
+          <div class="float-card f1">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>
+            <span><b>Pembayaran</b><small>Berhasil</small></span>
+          </div>
+          <div class="float-card f2">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20"/></svg>
+            <span><b>Rp 1.280.000</b><small>Penjualan hari ini</small></span>
+          </div>
         </div>
       </div>
     </section>
@@ -87,32 +120,44 @@
         </div>
         <div class="features">
           <article class="card reveal">
-            <div class="icon blue">▣</div>
+            <div class="icon blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M3 11h18"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><circle cx="12" cy="15.5" r="1.3"/></svg>
+            </div>
             <h3>Kasir Cepat</h3>
             <p>Proses transaksi dengan alur kasir yang sederhana dan mudah digunakan.</p>
           </article>
           <article class="card reveal">
-            <div class="icon violet">◇</div>
+            <div class="icon violet">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5Z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg>
+            </div>
             <h3>Manajemen Produk</h3>
             <p>Atur produk, SKU, kategori, harga jual, satuan, dan stok minimum.</p>
           </article>
           <article class="card reveal">
-            <div class="icon green">▤</div>
+            <div class="icon green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9"/><path d="M10 13h4"/></svg>
+            </div>
             <h3>Stok Lebih Teratur</h3>
             <p>Pantau stok dan pergerakan barang agar operasional toko lebih terkendali.</p>
           </article>
           <article class="card reveal">
-            <div class="icon orange">◫</div>
+            <div class="icon orange">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v19l-3-2-3 2-3-2-3 2V2Z"/><path d="M9 7h6M9 11h6M9 15h3"/></svg>
+            </div>
             <h3>Riwayat Transaksi</h3>
             <p>Lihat transaksi yang sudah terjadi dan pantau aktivitas penjualan toko.</p>
           </article>
           <article class="card reveal">
-            <div class="icon cyan">◌</div>
+            <div class="icon cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l3-4 3 3 5-7"/></svg>
+            </div>
             <h3>Laporan</h3>
             <p>Dapatkan ringkasan penjualan untuk membantu memahami aktivitas bisnis.</p>
           </article>
           <article class="card reveal">
-            <div class="icon pink">⌁</div>
+            <div class="icon pink">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20"/><path d="M6 15h4"/></svg>
+            </div>
             <h3>Pembayaran Digital</h3>
             <p>Siapkan alur pembayaran digital untuk pengalaman transaksi yang lebih praktis.</p>
           </article>
@@ -201,8 +246,11 @@
           <label>YUPAY</label>
           <h2>Mulai kelola toko<br><span>dengan cara yang lebih modern.</span></h2>
           <p>Bangun operasional bisnis yang lebih rapi bersama YuPay.</p>
-          <div class="actions"><a class="btn primary" href="#harga">Mulai 7 Hari Gratis →</a><a class="btn light"
-              href="download.html">Download Aplikasi</a></div>
+          <div class="actions">
+            <a class="btn primary" href="#harga">Mulai 7 Hari Gratis →</a>
+            <a class="btn light" href="https://app.yupay.my.id" target="_blank" rel="noopener noreferrer">Masuk Aplikasi →</a>
+            <a class="btn light" href="download.html">Download Aplikasi</a>
+          </div>
         </div>
       </div>
     </section>
@@ -214,7 +262,7 @@
         <p>Aplikasi kasir digital untuk bisnis yang ingin bekerja lebih rapi.</p>
       </div>
       <div><a href="#hero">Home</a><a href="#fitur">Fitur</a><a href="#harga">Harga</a><a href="#faq">FAQ</a><a
-          href="download.html">Download</a><a href="kontak.html">Kontak</a></div>
+          href="download.html">Download</a><a href="kontak.html">Kontak</a><a href="https://app.yupay.my.id" target="_blank" rel="noopener noreferrer">Masuk Aplikasi</a></div>
       <div><a href="syarat-ketentuan.html">Syarat & Ketentuan</a><a href="kebijakan-privasi.html">Kebijakan Privasi</a>
       </div>
     </div>
