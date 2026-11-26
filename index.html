@@ -49,48 +49,131 @@
         <div class="preview reveal">
           <div class="window">
             <div class="window-top"><span>● ● ●</span><b>YuPay Dashboard</b><em>● Aktif</em></div>
-            <div class="mock">
+            <div class="mock" id="ypMock">
               <aside>
                 <strong><img class="mock-logo-img" src="assets/logo-yupay.png" alt="YuPay logo"> YuPay</strong>
-                <a class="active">
+                <a class="active" data-page="dashboard" role="button" tabindex="0">
                   <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
                   Dashboard
                 </a>
-                <a>
+                <a data-page="kasir" role="button" tabindex="0">
                   <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M3 11h18"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
                   Kasir
                 </a>
-                <a>
+                <a data-page="produk" role="button" tabindex="0">
                   <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5Z"/><path d="M3 8v8l9 5 9-5V8"/></svg>
                   Produk
                 </a>
-                <a>
+                <a data-page="stok" role="button" tabindex="0">
                   <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9"/></svg>
                   Stok
                 </a>
-                <a>
+                <a data-page="transaksi" role="button" tabindex="0">
                   <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v19l-3-2-3 2-3-2-3 2V2Z"/><path d="M9 7h6M9 11h6"/></svg>
                   Transaksi
                 </a>
-                <a>
+                <a data-page="laporan" role="button" tabindex="0">
                   <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l3-4 3 3 5-7"/></svg>
                   Laporan
                 </a>
               </aside>
+
               <div class="mock-main">
-                <div class="mock-head">
-                  <div><small>Selamat datang</small><b>Dashboard Toko</b></div><span>A</span>
+
+                <div class="mock-page active" data-page="dashboard">
+                  <div class="mock-head">
+                    <div><small>Selamat datang</small><b>Dashboard Toko</b></div><span>A</span>
+                  </div>
+                  <div class="stats">
+                    <div><small>Penjualan Hari Ini</small><b>Rp 4.280.000</b><i>+12,8%</i></div>
+                    <div><small>Transaksi</small><b>128</b><i>Hari ini</i></div>
+                  </div>
+                  <div class="chart">
+                    <div><b>Penjualan</b><small>7 hari terakhir</small></div>
+                    <section>
+                      <i style="height:42%" title="Senin"></i><i style="height:62%" title="Selasa"></i><i style="height:51%" title="Rabu"></i><i style="height:76%" title="Kamis"></i><i style="height:58%" title="Jumat"></i><i style="height:88%" title="Sabtu"></i><i style="height:72%" title="Minggu"></i>
+                    </section>
+                  </div>
                 </div>
-                <div class="stats">
-                  <div><small>Penjualan Hari Ini</small><b>Rp 4.280.000</b><i>+12,8%</i></div>
-                  <div><small>Transaksi</small><b>128</b><i>Hari ini</i></div>
+
+                <div class="mock-page" data-page="kasir">
+                  <div class="mock-head">
+                    <div><small>Buat transaksi penjualan</small><b>Kasir</b></div><span>A</span>
+                  </div>
+                  <div class="mock-search">
+                    <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+                    Cari produk atau SKU...
+                  </div>
+                  <div class="kasir-grid">
+                    <div class="mock-empty">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5Z"/><path d="M3 8v8l9 5 9-5V8"/></svg>
+                      <b>Pilih Produk</b><small>0 produk</small>
+                    </div>
+                    <div class="mock-empty">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                      <b>Keranjang kosong</b><small>Pilih produk untuk memulai</small>
+                    </div>
+                  </div>
                 </div>
-                <div class="chart">
-                  <div><b>Penjualan</b><small>7 hari terakhir</small></div>
-                  <section>
-                    <i style="height:42%" title="Senin"></i><i style="height:62%" title="Selasa"></i><i style="height:51%" title="Rabu"></i><i style="height:76%" title="Kamis"></i><i style="height:58%" title="Jumat"></i><i style="height:88%" title="Sabtu"></i><i style="height:72%" title="Minggu"></i>
-                  </section>
+
+                <div class="mock-page" data-page="produk">
+                  <div class="mock-head">
+                    <div><small>Kelola produk & persediaan</small><b>Produk</b></div><span>A</span>
+                  </div>
+                  <div class="mock-search">
+                    <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+                    Cari nama produk, SKU...
+                  </div>
+                  <div class="mock-pills">
+                    <span class="pill active">Semua</span><span class="pill">Aman</span><span class="pill">Menipis</span><span class="pill">Habis</span>
+                  </div>
+                  <div class="mock-empty wide">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5Z"/><path d="M3 8v8l9 5 9-5V8"/></svg>
+                    <b>Produk tidak ditemukan</b><small>Coba ubah pencarian atau filter stok</small>
+                  </div>
                 </div>
+
+                <div class="mock-page" data-page="stok">
+                  <div class="mock-head">
+                    <div><small>Pantau pergerakan stok toko</small><b>Stok</b></div><span>A</span>
+                  </div>
+                  <div class="stats">
+                    <div><small>Masuk</small><b>0</b><i>Semua</i></div>
+                    <div><small>Keluar</small><b>0</b><i>Semua</i></div>
+                  </div>
+                  <div class="mock-empty wide">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9"/></svg>
+                    <b>Belum ada riwayat</b><small>Muncul setelah stok masuk atau keluar</small>
+                  </div>
+                </div>
+
+                <div class="mock-page" data-page="transaksi">
+                  <div class="mock-head">
+                    <div><small>Riwayat transaksi penjualan</small><b>Transaksi</b></div><span>A</span>
+                  </div>
+                  <div class="stats">
+                    <div><small>Total Penjualan</small><b>Rp 0</b><i>Selesai</i></div>
+                    <div><small>Refund</small><b>0</b><i>Dibatalkan 0</i></div>
+                  </div>
+                  <div class="mock-empty wide">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v19l-3-2-3 2-3-2-3 2V2Z"/><path d="M9 7h6M9 11h6"/></svg>
+                    <b>Tidak ada transaksi</b><small>Belum ada transaksi sesuai filter</small>
+                  </div>
+                </div>
+
+                <div class="mock-page" data-page="laporan">
+                  <div class="mock-head">
+                    <div><small>Performa penjualan toko</small><b>Laporan</b></div><span>A</span>
+                  </div>
+                  <div class="stats">
+                    <div><small>Total Omzet</small><b>Rp 0</b><i>7 hari</i></div>
+                    <div><small>Laba Kotor</small><b>Rp 0</b><i>Margin 0%</i></div>
+                  </div>
+                  <div class="mock-pills">
+                    <span class="pill">Export CSV</span><span class="pill">Export Excel</span>
+                  </div>
+                </div>
+
               </div>
             </div>
           </div>
